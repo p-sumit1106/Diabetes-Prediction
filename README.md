@@ -1,4 +1,5 @@
 # Diabetes Prediction Using Machine Learning
+Live demo: https://diabetes-prediction-mp.streamlit.app/
 
 ## Project Overview
 This project predicts the likelihood of diabetes using machine learning techniques. 
